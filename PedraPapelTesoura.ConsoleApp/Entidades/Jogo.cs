@@ -10,7 +10,9 @@ public static class Jogo
 
         if (escolhaJogador == escolhaComputador)
         {
+            Console.ForegroundColor = ConsoleColor.Yellow;
             Console.WriteLine("Empate!");
+            Console.ResetColor();
         }
         else if (escolhaJogador == ESCOLHA_PEDRA)
         {
@@ -19,12 +21,16 @@ public static class Jogo
             if (escolhaComputador == ESCOLHA_PAPEL)
             {
                 Console.WriteLine("Papel");
+                Console.ForegroundColor = ConsoleColor.Red;
                 Console.WriteLine("O computador venceu!");
+                Console.ResetColor();
             }
             else if (escolhaComputador == ESCOLHA_TESOURA)
             {
                 Console.WriteLine("Tesoura");
+                Console.ForegroundColor = ConsoleColor.Green;
                 Console.WriteLine("Você venceu!");
+                Console.ResetColor();
             }
         }
         else if (escolhaJogador == ESCOLHA_PAPEL)
@@ -34,12 +40,16 @@ public static class Jogo
             if (escolhaComputador == ESCOLHA_TESOURA)
             {
                 Console.WriteLine("Tesoura");
+                Console.ForegroundColor = ConsoleColor.Red;
                 Console.WriteLine("O computador venceu!");
+                Console.ResetColor();
             }
             else if (escolhaComputador == ESCOLHA_PEDRA)
             {
                 Console.WriteLine("Pedra");
+                Console.ForegroundColor = ConsoleColor.Green;
                 Console.WriteLine("Você venceu!");
+                Console.ResetColor();
             }
         }
         else if (escolhaJogador == ESCOLHA_TESOURA)
@@ -49,12 +59,16 @@ public static class Jogo
             if (escolhaComputador == ESCOLHA_PEDRA)
             {
                 Console.WriteLine("Pedra");
+                Console.ForegroundColor = ConsoleColor.Red;
                 Console.WriteLine("O computador venceu!");
+                Console.ResetColor();
             }
             else if (escolhaComputador == ESCOLHA_PAPEL)
             {
                 Console.WriteLine("Papel");
+                Console.ForegroundColor = ConsoleColor.Green;
                 Console.WriteLine("Você venceu!");
+                Console.ResetColor();
             }
         }
 

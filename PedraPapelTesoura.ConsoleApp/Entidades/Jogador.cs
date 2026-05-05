@@ -10,7 +10,23 @@ public static class Jogador
         {
             Console.Clear();
             Console.WriteLine("-----------------------------");
-            Console.WriteLine("Pedra, Papel, Tesoura");
+
+            Console.ForegroundColor = ConsoleColor.Magenta;
+            Console.Write("Pedra");
+
+            Console.ForegroundColor = ConsoleColor.White;
+            Console.Write(", ");
+
+            Console.ForegroundColor = ConsoleColor.Blue;
+            Console.Write("Papel");
+
+            Console.ForegroundColor = ConsoleColor.White;
+            Console.Write(", ");
+
+            Console.ForegroundColor = ConsoleColor.Cyan;
+            Console.WriteLine("Tesoura");
+            Console.ResetColor();
+
             Console.WriteLine("-----------------------------");
             Console.WriteLine("1 - Pedra");
             Console.WriteLine("2 - Papel");
